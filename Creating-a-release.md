@@ -4,3 +4,4 @@
 4. `git push --tags`
 5. Draft a new release from the new tag
 6. `git push` - triggers build and uploads artifacts 
+7. Publish the draft release
